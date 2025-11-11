@@ -1,0 +1,53 @@
+# Database configuration files with credentials
+db_connect.inc
+inc/db_connect.inc
+
+# Environment and configuration files
+.env
+.env.local
+config.inc.php
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+error_log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Uploaded files (if you want to exclude user uploads)
+# uploads/
+# images/uploads/
+
+# PHP specific
+composer.phar
+vendor/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Session files
+sessions/
+

@@ -1,0 +1,415 @@
+/* HEADER */
+
+#loginbar {
+  background-color: #171929;
+  /* Background color */
+  color: #523fc0;
+  /* Text color */
+  padding: 5px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  border: 1px solid #444;
+  /* Add a border */
+  border-radius: 5px;
+  /* Rounded corners */
+  width: 180px;
+  /* Adjust the width as needed */
+  margin: 0 auto;
+  /* Center the box horizontally */
+}
+
+
+#loginbar a {
+  color: #fff;
+  /* Link color */
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+#loginbar a:hover {
+  text-decoration: underline;
+}
+
+/* BODY */
+
+
+
+
+
+
+
+
+/* INDEX PAGE */
+
+
+footer {
+  text-align: center;
+  color: #445079;
+  font-family: 'Ysabeau SC';
+  background-color: #abacbb;
+  clear: both;
+  padding: 25px;
+  font-weight: 550;
+}
+
+/* Facilities */
+#facintro {
+  text-align: center;
+
+}
+
+#TYPE {
+  font-family: 'Exo', sans-serif;
+
+  margin: 0px;
+
+  color: #060F2D;
+  font-size: 27px;
+  padding: 15px;
+  float: central
+}
+
+#table-container {
+  float: right;
+  /* Float the container to the right */
+  width: 48%;
+  /* Adjust the width as needed */
+
+  /* Add some margin to separate the table from other content */
+  margin-left: 10%;
+}
+
+
+th {
+  line-height: 3.5;
+}
+
+#brige {
+  float: left;
+  /* Float the container to the right */
+  width: 35%;
+  /* Adjust the width as needed */
+  margin-left: 110px;
+  /* Add some margin to separate the table from other content */
+  margin-bottom: 30px;
+}
+
+
+
+p {
+  text-align: center;
+  font-family: 'Ysabeau SC';
+  font-size: 13px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  color: #233165;
+  font-weight: 625;
+  width: 100%;
+}
+
+
+#gallery {
+  text-align: center;
+}
+
+#opra {
+  margin: 10px;
+
+  border: 1px solid #e3e7eb;
+
+  width: 350px;
+
+  border-radius: 20px;
+
+  display: inline-block;
+
+}
+
+#opra img {
+  width: 100%;
+
+  height: auto;
+
+  border-top-left-radius: 20px;
+
+  border-top-right-radius: 20px;
+
+}
+
+#detail {
+  width: 15px;
+  height: 15px;
+  float: left;
+
+}
+
+#detail123 {
+  width: 15px;
+  height: 15px;
+  float: left;
+  margin-left: 45%;
+
+
+}
+
+#detail1234 {
+  margin-left: 50%;
+}
+
+h3 {
+  text-align: center;
+  font-family: 'Exo';
+  color: #233165;
+}
+
+/* ADD */
+.required::after {
+  content: "*";
+  color: red;
+  margin-left: 5px;
+  /* Adjust the spacing between the text and asterisk */
+}
+
+
+#input {
+  width: 100%;
+  padding: 10px;
+  /* Slightly reduce padding for a cleaner look */
+  margin: 10px 0;
+  /* Add vertical margin for spacing */
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  /* Add a border for better visual separation */
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+  /* Remove the default outline when focused */
+  transition: border-color 0.3s;
+  /* Add a smooth transition for the border color */
+}
+
+/* Style for the input when it's focused (clicked) */
+#input:focus {
+  border-color: #007bff;
+  /* Change border color when focused */
+}
+
+
+#indexbd {
+  background-color: gray;
+
+
+  margin: 0 auto;
+
+  justify-content: center;
+}
+
+.submitinput {
+  float: right;
+  background-color: #060f2d;
+  color: white;
+  text-align: center;
+  padding: 10px 20px;
+  /* Adjust padding for a better button size */
+  border-radius: 5px;
+  font-size: 16px;
+  margin-top: 15px;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  /* Smooth background color transition on hover */
+}
+
+.submitinput:hover {
+  background-color: #0a1f5f;
+}
+
+.clearinput {
+  float: right;
+  background-color: white;
+  color: black;
+  text-align: center;
+  padding: 10px 20px;
+  /* Adjust padding for a better button size */
+  border: 1px solid #ccc;
+  /* Add a subtle border */
+  border-radius: 5px;
+  /* make the a eage more rourd */
+  font-size: 16px;
+  margin-top: 15px;
+  cursor: pointer;
+  /* Add cursor style on hover */
+  transition: background-color 0.3s ease;
+  /* Smooth background color transition on hover */
+}
+
+.clearinput:hover {
+  background-color: #f0f0f0;
+  /* Lighter background color on hover */
+}
+
+h1,
+h3,
+h4,
+h5,
+h6 {
+
+  font-family: 'Exo', sans-serif;
+
+  margin: 0px;
+
+  color: #060F2D;
+
+  padding: 15px;
+
+}
+
+h1 {
+
+  font-size: 500%;
+
+  font-family: 'Exo', sans-serif;
+
+  font-variant-caps: all-petite-caps;
+
+  margin-top: 5px;
+
+}
+
+
+
+h2 {
+
+  font-family: 'Exo', sans-serif;
+
+  margin: 0px;
+
+  font-size: 100%;
+
+  color: black;
+
+
+
+  padding: 15px;
+
+  margin-bottom: 0px;
+
+}
+
+h3 {
+
+  font-size: 1.5em;
+
+  font-family: 'Exo', sans-serif;
+
+  text-align: center;
+
+}
+
+h4 {
+
+  font-size: 1.05em;
+
+  text-align: left;
+}
+
+#almost {
+  float: center;
+  
+  margin-right: 500%;
+}
+
+#h9{
+  font-size: 70px;
+  float: left;
+  margin-top: 55px;
+  margin-right: 0%;
+}
+  
+
+
+
+p {
+
+  font-family: 'Ysabeau SC';
+
+  font-size: 1.05em;
+
+  color: #5E688A;
+
+  text-align: center;
+
+  font-variant: small-caps;
+
+}
+
+h5 {
+  font-family: 'Exo', sans-serif;
+  font-family: 'Permanent Marker', cursive;
+  font-weight: 700;
+  font-size: 70px;
+  margin-bottom: 10px;
+  color: white
+}
+
+
+.edit-button,
+.delete-button {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-right: 10px;
+  background-color: #007bff;
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-left: 20px;
+}
+
+.edit-button:hover,
+.delete-button:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+
+
+/*usermesg*/
+/* CSS to style success and error messages */
+#messagesuccess {
+  background-color: #445079;
+  padding: 10px 20px;
+}
+
+
+#messageerror {
+  background-color: #445079;
+  padding: 10px 20px;
+}
+
+
+#display {
+  width: 30%;
+  margin: auto;
+  margin-bottom: 1em;
+  margin-top: 0em;
+}
+
+#demo {
+  float: left;
+  margin-top: 55px;
+  margin-right: 0%;
+}
+
+#lines {
+  float: left;
+
+}
+
+#lines2 {
+  float: right;
+}
